@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment files (never commit secrets)
+.env
+*.env
+!.env.example
+!*.env.example
+
+# Build outputs
+dist/
+*/dist/
+hardhat/cache/
+hardhat/artifacts/
+
+# Local SQLite databases
+*.db
+*.db-shm
+*.db-wal
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#facc15"/>
+    </linearGradient>
+    <linearGradient id="text-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fef9c3"/>
+      <stop offset="100%" stop-color="#facc15"/>
+    </linearGradient>
+  </defs>
+  <!-- Hexagon background -->
+  <polygon
+    points="32,4 56.78,18 56.78,46 32,60 7.22,46 7.22,18"
+    fill="url(#bg)"
+  />
+  <!-- Inner ring -->
+  <polygon
+    points="32,9 52.4,20.5 52.4,43.5 32,55 11.6,43.5 11.6,20.5"
+    fill="none"
+    stroke="rgba(255,255,255,0.18)"
+    stroke-width="1"
+  />
+  <!-- SHT text -->
+  <text
+    x="32"
+    y="38"
+    text-anchor="middle"
+    font-family="'Segoe UI', system-ui, -apple-system, sans-serif"
+    font-weight="900"
+    font-size="16"
+    letter-spacing="0.5"
+    fill="url(#text-grad)"
+  >SHT</text>
+</svg>
